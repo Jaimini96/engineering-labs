@@ -5,10 +5,12 @@
 #include <stdexcept>
 #include <string_view>
 
-class FileError : public std::runtime_error { using std::runtime_error::runtime_error; };
+class FileError : public std::runtime_error {
+    using std::runtime_error::runtime_error;
+};
 
 class FileHandle {
-public:
+  public:
     FileHandle(const std::filesystem::path& path, std::string_view mode);
     ~FileHandle() noexcept;
     FileHandle(const FileHandle&) = delete;
@@ -18,6 +20,7 @@ public:
     std::size_t write(std::span<const std::byte> bytes);
     void flush();
     [[nodiscard]] bool is_open() const noexcept;
-private:
-    std::FILE* file_ = nullptr;
+
+  private:
+    [[maybe_unused]] std::FILE* file_ = nullptr;
 };

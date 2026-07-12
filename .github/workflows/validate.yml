@@ -6,6 +6,23 @@ on:
 permissions:
   contents: read
 jobs:
+  formatting-and-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install formatters
+        run: pip install ruff==0.12.4 clang-format==20.1.8
+      - name: Check Python
+        run: ruff format --check labs/python && ruff check labs/python
+      - name: Check C++ formatting
+        run: clang-format --dry-run --Werror $(find labs/cpp -type f \( -name '*.cpp' -o -name '*.hpp' \))
+      - name: Check Java formatting
+        run: |
+          curl -fsSL -o /tmp/google-java-format.jar https://github.com/google/google-java-format/releases/download/v1.24.0/google-java-format-1.24.0-all-deps.jar
+          java -jar /tmp/google-java-format.jar --dry-run --set-exit-if-changed $(find labs/java -name '*.java')
   hygiene:
     runs-on: ubuntu-latest
     steps:

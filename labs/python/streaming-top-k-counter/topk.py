@@ -1,4 +1,5 @@
 """Streaming frequency counter with deterministic ranking."""
+
 from collections.abc import Hashable, Iterable
 
 
@@ -14,10 +15,14 @@ class TopKCounter:
         raise NotImplementedError("Phase 1 TODO: validate and add the weighted count")
 
     def merge(self, other: "TopKCounter") -> None:
-        raise NotImplementedError("Phase 3 TODO: add every source count without sharing mutable state")
+        raise NotImplementedError(
+            "Phase 3 TODO: add every source count without sharing mutable state"
+        )
 
     def top(self) -> list[tuple[Hashable, int]]:
-        raise NotImplementedError("Phase 1 TODO: return at most k items; Phase 2 makes ties deterministic")
+        raise NotImplementedError(
+            "Phase 1 TODO: return at most k items; Phase 2 makes ties deterministic"
+        )
 
     @classmethod
     def from_items(cls, k: int, items: Iterable[Hashable]) -> "TopKCounter":
