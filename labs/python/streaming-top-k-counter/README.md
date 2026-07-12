@@ -15,7 +15,11 @@ An observability pipeline must continuously identify its most frequent event key
 2. Make ties deterministic and return snapshots that do not alias internal state.
 3. Merge counters and remain correct with high-cardinality input.
 
-Run `make doctor` and progress through `make test-phase-1` to `make test-phase-3`.
+## Run and debug
+
+Open this directory in VS Code or PyCharm with Python 3.11 or newer. Use the test explorer or gutter controls in `tests/test_counter.py` to run or debug a phase class or individual test.
+
+From a terminal, run `make doctor` and progress through `make test-phase-1` to `make test-phase-3`.
 
 ## Debugging hints
 

@@ -15,7 +15,11 @@ A deployment controller needs a safe, reproducible order for starting services. 
 2. Include referenced-only nodes, preserve the input, and make tie-breaking lexicographic.
 3. Detect cycles with a closed path and avoid recursion limits on deep graphs.
 
-Run `make doctor`, followed by each `make test-phase-N` target.
+## Run and debug
+
+Open this directory in VS Code or PyCharm with Python 3.11 or newer. Both IDEs discover the `unittest` classes in `tests/test_resolver.py`; use the play/debug control beside `Phase1`, `Phase2`, `Phase3`, or an individual test.
+
+From a terminal, run `make doctor`, followed by each `make test-phase-N` target.
 
 ## Debugging hints
 

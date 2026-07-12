@@ -15,7 +15,11 @@ A binary-protocol service needs a small ownership-safe wrapper around the C file
 2. Delete copying and implement ownership-transferring move operations.
 3. Analyze partial writes, destructor constraints, and exception safety.
 
-Run `make doctor`, then the phased targets.
+## Run and debug
+
+Open this directory as a CMake project in CLion, or in VS Code with C/C++ and CMake Tools installed. Run or debug the `raii_file_tests` target from the IDE and place breakpoints in `src/file_handle.cpp` to inspect ownership transfer and cleanup.
+
+From a terminal, run `make doctor`, then the phased targets.
 
 ## Debugging hints
 

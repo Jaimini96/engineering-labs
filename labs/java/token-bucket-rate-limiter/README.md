@@ -17,7 +17,11 @@ The bucket starts full. `tryAcquire(n)` consumes all requested permits atomicall
 2. Continuous deterministic refill using the injected clock.
 3. Contention safety: successful acquisitions cannot exceed available permits.
 
-Run `make doctor`, then `make test-phase-1`, `make test-phase-2`, and `make test-phase-3`.
+## Run and debug
+
+Open this directory as a Maven project in IntelliJ IDEA, then open `TokenBucketTest`. Use the gutter controls to run or debug one test at a time. Tests carry `phase1`, `phase2`, and `phase3` JUnit tags for tag-based run configurations.
+
+From a terminal, run `make doctor`, then `make test-phase-1`, `make test-phase-2`, and `make test-phase-3`.
 
 ## Debugging hints
 

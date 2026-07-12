@@ -19,6 +19,12 @@ You maintain a service-discovery client that caches endpoint metadata. Entries m
 2. Add deterministic expiration using the injected `Clock`; do not use wall-clock calls directly.
 3. Preserve the contract under concurrent reads and writes without serializing unrelated work unnecessarily.
 
+## Run and debug
+
+Open this directory as a Maven project in IntelliJ IDEA. After Maven finishes importing, open `TtlCacheTest` and use the gutter play/debug button beside an individual test. The `phase1`, `phase2`, and `phase3` JUnit tags can also be used in IntelliJ run configurations.
+
+Command-line alternative:
+
 ```bash
 make doctor
 make test-phase-1

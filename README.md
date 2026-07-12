@@ -2,7 +2,7 @@
 
 Practice production engineering concepts by implementing focused systems components against an evolving test suite.
 
-Each lab is designed to start quickly: clone the repository, choose a lab, read its brief, and run one command. Tests are grouped into phases so that the feedback grows with your implementation rather than revealing the complete design at once.
+Each lab is designed to start quickly: clone the repository, open one lab in your preferred IDE, read its brief, and run a test. Tests are grouped into phases so that the feedback grows with your implementation rather than revealing the complete design at once.
 
 ## Lab catalog
 
@@ -18,10 +18,11 @@ Each lab is designed to start quickly: clone the repository, choose a lab, read 
 ## How the labs work
 
 1. Pick one lab and read its learning goals.
-2. Run `make test-phase-1` from that lab directory.
-3. Implement only enough to pass the current phase.
-4. Continue through the later phases and answer the design questions.
-5. Use the self-review checklist before considering the exercise complete.
+2. Open that lab directory as its own project in your IDE.
+3. Run or debug the Phase 1 test from the editor gutter or test explorer.
+4. Implement only enough to pass the current phase.
+5. Continue through the later phases and answer the design questions.
+6. Use the self-review checklist before considering the exercise complete.
 
 Starter implementations compile but are intentionally incomplete. A failing test is the beginning of the exercise, not a repository defect.
 
@@ -31,12 +32,8 @@ Starter implementations compile but are intentionally incomplete. A failing test
 - Python labs: Python 3.11+
 - C++ labs: CMake 3.19+ and a C++20 compiler
 
-Run `make doctor` inside a lab to check the relevant toolchain.
+See [IDE_SETUP.md](IDE_SETUP.md) for IntelliJ IDEA, VS Code, CLion, and PyCharm setup. Every lab also includes `make doctor` and phased command-line targets.
 
 ## Philosophy
 
 These are implementation labs, not tutorials with the answer embedded. Each exercise emphasizes explicit contracts, deterministic tests, realistic constraints, and engineering tradeoffs. The repository deliberately avoids network services and large dependency graphs so that attention stays on the concept.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). Proposals should describe the production scenario, learning objectives, phase progression, and the invariant each test teaches.

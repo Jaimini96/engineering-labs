@@ -15,7 +15,11 @@ Implement the bounded queue at the handoff point of a telemetry pipeline. Storag
 2. Correct construction and destruction of elements in fixed storage.
 3. Move-only values and exception-safety analysis.
 
-Run `make doctor`, then the phased targets. The compact executable covers the cumulative public contract; use the phase descriptions to constrain each implementation step.
+## Run and debug
+
+Open this directory as a CMake project in CLion, or in VS Code with C/C++ and CMake Tools installed. Configure the project, then run or debug the `ring_buffer_tests` target using the gutter or testing view. Set breakpoints directly in `tests/ring_buffer_test.cpp` and `include/ring_buffer.hpp`.
+
+From a terminal, run `make doctor`, then a phased target. The compact executable covers the cumulative public contract; use the phase descriptions to constrain each implementation step.
 
 ## Debugging hints
 
