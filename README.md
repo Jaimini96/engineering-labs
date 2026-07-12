@@ -10,10 +10,25 @@ Each lab is designed to start quickly: clone the repository, open one lab in you
 | --- | --- | --- | --- |
 | Java | [Thread-Safe TTL Cache](labs/java/thread-safe-ttl-cache) | concurrency, time, cache semantics | Senior |
 | Java | [Token Bucket Rate Limiter](labs/java/token-bucket-rate-limiter) | admission control, deterministic time | Mid–Senior |
+| Java | [Concurrent Circuit Breaker](labs/java/circuit-breaker) | failure isolation, state machines | Senior |
+| Java | [Bounded Blocking Queue](labs/java/bounded-blocking-queue) | backpressure, condition synchronization | Senior |
+| Java | [Retry with Exponential Backoff](labs/java/retry-with-backoff) | retry policy, deterministic delays | Mid–Senior |
+| Java | [Idempotent Command Executor](labs/java/idempotent-executor) | duplicate coalescing, retention | Senior |
+| Java | [Concurrent Metrics Aggregator](labs/java/concurrent-metrics-aggregator) | atomic aggregation, snapshots | Senior |
 | Python | [Dependency Graph Resolver](labs/python/dependency-graph-resolver) | graph algorithms, diagnostics | Mid–Senior |
 | Python | [Streaming Top-K Counter](labs/python/streaming-top-k-counter) | bounded-memory analytics, ordering | Mid–Senior |
+| Python | [File-Backed Key-Value Store](labs/python/file-backed-kv-store) | durability, recovery, compaction | Senior |
+| Python | [Feature Flag Evaluator](labs/python/feature-flag-evaluator) | deterministic rollout, rule evaluation | Mid–Senior |
+| Python | [Event Normalization Pipeline](labs/python/event-normalization-pipeline) | validation, canonical schemas | Mid–Senior |
+| Python | [Retryable Task Runner](labs/python/retryable-task-runner) | retries, cancellation, deadlines | Senior |
+| Python | [Sliding-Window Analytics](labs/python/sliding-window-analytics) | time windows, incremental aggregation | Senior |
 | C++ | [Ring Buffer](labs/cpp/ring-buffer) | object lifetime, generic containers | Senior |
 | C++ | [RAII File Wrapper](labs/cpp/raii-file-wrapper) | ownership, move semantics, error handling | Mid–Senior |
+| C++ | [Consistent Hashing Ring](labs/cpp/consistent-hashing-ring) | topology changes, virtual nodes | Senior |
+| C++ | [Ownership-Safe LRU Cache](labs/cpp/lru-cache) | recency, move-only ownership | Senior |
+| C++ | [Defensive Binary Protocol Parser](labs/cpp/binary-protocol-parser) | untrusted input, bounds safety | Senior |
+| C++ | [Fixed-Size Allocator](labs/cpp/fixed-size-allocator) | alignment, lifetime, pool invariants | Senior |
+| C++ | [Concurrent Work Queue](labs/cpp/concurrent-work-queue) | blocking coordination, shutdown | Senior |
 
 ## How the labs work
 

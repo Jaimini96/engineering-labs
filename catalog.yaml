@@ -1,5 +1,25 @@
 schema_version: 1
 labs:
+  - id: java-circuit-breaker
+    language: java
+    path: labs/java/circuit-breaker
+    difficulty: senior
+  - id: java-bounded-blocking-queue
+    language: java
+    path: labs/java/bounded-blocking-queue
+    difficulty: senior
+  - id: java-retry-with-backoff
+    language: java
+    path: labs/java/retry-with-backoff
+    difficulty: mid-senior
+  - id: java-idempotent-executor
+    language: java
+    path: labs/java/idempotent-executor
+    difficulty: senior
+  - id: java-concurrent-metrics-aggregator
+    language: java
+    path: labs/java/concurrent-metrics-aggregator
+    difficulty: senior
   - id: java-thread-safe-ttl-cache
     language: java
     path: labs/java/thread-safe-ttl-cache
@@ -20,7 +40,47 @@ labs:
     language: cpp
     path: labs/cpp/ring-buffer
     difficulty: senior
+  - id: python-file-backed-kv-store
+    language: python
+    path: labs/python/file-backed-kv-store
+    difficulty: senior
+  - id: python-feature-flag-evaluator
+    language: python
+    path: labs/python/feature-flag-evaluator
+    difficulty: mid-senior
+  - id: python-event-normalization-pipeline
+    language: python
+    path: labs/python/event-normalization-pipeline
+    difficulty: mid-senior
+  - id: python-retryable-task-runner
+    language: python
+    path: labs/python/retryable-task-runner
+    difficulty: senior
+  - id: python-sliding-window-analytics
+    language: python
+    path: labs/python/sliding-window-analytics
+    difficulty: senior
   - id: cpp-raii-file-wrapper
     language: cpp
     path: labs/cpp/raii-file-wrapper
     difficulty: mid-senior
+  - id: cpp-consistent-hashing-ring
+    language: cpp
+    path: labs/cpp/consistent-hashing-ring
+    difficulty: senior
+  - id: cpp-lru-cache
+    language: cpp
+    path: labs/cpp/lru-cache
+    difficulty: senior
+  - id: cpp-binary-protocol-parser
+    language: cpp
+    path: labs/cpp/binary-protocol-parser
+    difficulty: senior
+  - id: cpp-fixed-size-allocator
+    language: cpp
+    path: labs/cpp/fixed-size-allocator
+    difficulty: senior
+  - id: cpp-concurrent-work-queue
+    language: cpp
+    path: labs/cpp/concurrent-work-queue
+    difficulty: senior
