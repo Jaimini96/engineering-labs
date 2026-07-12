@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.19)
+project(raii_file_lab LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(raii_file_tests tests/file_handle_test.cpp src/file_handle.cpp)
+target_include_directories(raii_file_tests PRIVATE include)
+enable_testing()
+add_test(NAME raii_file_tests COMMAND raii_file_tests)

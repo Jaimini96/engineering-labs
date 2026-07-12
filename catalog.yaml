@@ -1,0 +1,26 @@
+schema_version: 1
+labs:
+  - id: java-thread-safe-ttl-cache
+    language: java
+    path: labs/java/thread-safe-ttl-cache
+    difficulty: senior
+  - id: java-token-bucket-rate-limiter
+    language: java
+    path: labs/java/token-bucket-rate-limiter
+    difficulty: mid-senior
+  - id: python-dependency-graph-resolver
+    language: python
+    path: labs/python/dependency-graph-resolver
+    difficulty: mid-senior
+  - id: python-streaming-top-k-counter
+    language: python
+    path: labs/python/streaming-top-k-counter
+    difficulty: mid-senior
+  - id: cpp-ring-buffer
+    language: cpp
+    path: labs/cpp/ring-buffer
+    difficulty: senior
+  - id: cpp-raii-file-wrapper
+    language: cpp
+    path: labs/cpp/raii-file-wrapper
+    difficulty: mid-senior
