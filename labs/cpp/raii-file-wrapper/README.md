@@ -11,13 +11,16 @@ A binary-protocol service needs a small ownership-safe wrapper around the C file
 
 ## Phases
 
+Follow [PHASES.md](PHASES.md) for implementation TODOs, expected failures, hints, and completion checks.
+
 1. Open, write, flush, close, and report failures with `FileError`.
 2. Delete copying and implement ownership-transferring move operations.
 3. Analyze partial writes, destructor constraints, and exception safety.
+4. Harden large writes and repeated acquisition/release cycles.
 
 ## Run and debug
 
-Open this directory as a CMake project in CLion, or in VS Code with C/C++ and CMake Tools installed. Run or debug the `raii_file_tests` target from the IDE and place breakpoints in `src/file_handle.cpp` to inspect ownership transfer and cleanup.
+Open this directory as a CMake project in CLion, or in VS Code with C/C++ and CMake Tools installed. Each phase is a separate test executable under `tests/`; run or debug it from the IDE and place breakpoints in `src/file_handle.cpp` to inspect ownership transfer and cleanup.
 
 From a terminal, run `make doctor`, then the phased targets.
 

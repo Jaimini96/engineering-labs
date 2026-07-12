@@ -15,13 +15,16 @@ You maintain a service-discovery client that caches endpoint metadata. Entries m
 
 ## Phases
 
+Follow [PHASES.md](PHASES.md) for implementation TODOs, expected failures, hints, and completion checks.
+
 1. Implement storage, overwrite, lookup, removal, and argument validation.
 2. Add deterministic expiration using the injected `Clock`; do not use wall-clock calls directly.
 3. Preserve the contract under concurrent reads and writes without serializing unrelated work unnecessarily.
+4. Harden cleanup behavior and validate the implementation against larger mixed-expiration populations.
 
 ## Run and debug
 
-Open this directory as a Maven project in IntelliJ IDEA. After Maven finishes importing, open `TtlCacheTest` and use the gutter play/debug button beside an individual test. The `phase1`, `phase2`, and `phase3` JUnit tags can also be used in IntelliJ run configurations.
+Open this directory as a Maven project in IntelliJ IDEA. After Maven finishes importing, open the matching `PhaseN...Test` class and use the gutter play/debug button beside an individual test. The `phase1` through `phase4` JUnit tags can also be used in IntelliJ run configurations.
 
 Command-line alternative:
 
@@ -30,6 +33,7 @@ make doctor
 make test-phase-1
 make test-phase-2
 make test-phase-3
+make test-phase-4
 ```
 
 ## Debugging hints

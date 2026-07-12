@@ -11,13 +11,16 @@ Implement the bounded queue at the handoff point of a telemetry pipeline. Storag
 
 ## Phases
 
+Follow [PHASES.md](PHASES.md) for implementation TODOs, expected failures, hints, and completion checks.
+
 1. Capacity, size, FIFO operations, full/empty behavior, and wraparound.
 2. Correct construction and destruction of elements in fixed storage.
 3. Move-only values and exception-safety analysis.
+4. Harden wraparound behavior through repeated full/empty cycles and larger workloads.
 
 ## Run and debug
 
-Open this directory as a CMake project in CLion, or in VS Code with C/C++ and CMake Tools installed. Configure the project, then run or debug the `ring_buffer_tests` target using the gutter or testing view. Set breakpoints directly in `tests/ring_buffer_test.cpp` and `include/ring_buffer.hpp`.
+Open this directory as a CMake project in CLion, or in VS Code with C/C++ and CMake Tools installed. Each phase is a separate test executable under `tests/`, so the IDE test view exposes four independently runnable phases. Set breakpoints in the current phase file and `include/ring_buffer.hpp`.
 
 From a terminal, run `make doctor`, then a phased target. The compact executable covers the cumulative public contract; use the phase descriptions to constrain each implementation step.
 

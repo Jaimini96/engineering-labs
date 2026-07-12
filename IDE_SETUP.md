@@ -36,6 +36,7 @@ make doctor
 make test-phase-1
 make test-phase-2
 make test-phase-3
+make test-phase-4
 make test
 ```
 

@@ -11,17 +11,20 @@ Build the admission-control component used in front of an expensive API. It must
 
 ## Contract and phases
 
+Follow [PHASES.md](PHASES.md) for implementation TODOs, expected failures, hints, and completion checks.
+
 The bucket starts full. `tryAcquire(n)` consumes all requested permits atomically or consumes none. Capacity and refill rate must be positive, permit requests must be positive, and refill never exceeds capacity.
 
 1. Capacity, validation, and all-or-nothing acquisition.
 2. Continuous deterministic refill using the injected clock.
 3. Contention safety: successful acquisitions cannot exceed available permits.
+4. Numeric hardening: non-finite rates, large values, repeated fractional refills, and long idle periods.
 
 ## Run and debug
 
-Open this directory as a Maven project in IntelliJ IDEA, then open `TokenBucketTest`. Use the gutter controls to run or debug one test at a time. Tests carry `phase1`, `phase2`, and `phase3` JUnit tags for tag-based run configurations.
+Open this directory as a Maven project in IntelliJ IDEA, then open the matching `PhaseN...Test` class. Use the gutter controls to run or debug one test at a time. Tests carry `phase1` through `phase4` JUnit tags for tag-based run configurations.
 
-From a terminal, run `make doctor`, then `make test-phase-1`, `make test-phase-2`, and `make test-phase-3`.
+From a terminal, run `make doctor`, then progress from `make test-phase-1` through `make test-phase-4`.
 
 ## Debugging hints
 
